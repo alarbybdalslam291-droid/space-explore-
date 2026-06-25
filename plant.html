@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>الكواكب | Space Explorer</title>
+
+<link rel="stylesheet" href="css/planets.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>🪐 الكواكب</h1>
+
+<a href="index.html">
+العودة للرئيسية
+</a>
+
+</nav>
+
+<header class="hero">
+
+<h1>
+
+استكشف كواكب المجموعة الشمسية
+
+</h1>
+
+<p>
+
+اضغط على أي كوكب لمعرفة المزيد عنه
+
+</p>
+
+</header>
+
+<section class="planets-grid">
+
+<div class="planet-card" data-planet="mercury">
+
+<div class="planet mercury"></div>
+<img src="images/mercury.jpg" alt="Mercury" class="planet-image" width="200" height="200">
+
+<h2>عطارد</h2>
+
+</div>
+
+<div class="planet-card" data-planet="venus">
+
+<div class="planet venus"></div>
+<img src="images/venus.jpg" alt="Venus" class="planet-image" width="200" height="170">
+<h2>الزهرة</h2>
+
+</div>
+
+<div class="planet-card" data-planet="earth">
+
+<div class="planet earth"></div>
+<img src="images/earth.jpg" alt="Earth" class="planet-image" width="200" height="400">
+<h2>الأرض</h2>
+
+</div>
+
+<div class="planet-card" data-planet="mars">
+
+<div class="planet mars"></div>
+<img src="images/mars.jpg" alt="Mars" class="planet-image" width="200" height="200">
+<h2>المريخ</h2>
+
+</div>
+
+<div class="planet-card" data-planet="jupiter">
+
+<div class="planet jupiter"></div>
+<img src="images/jupiter.jpg" alt="Jupiter" class="planet-image" width="200" height="200">
+<h2>المشتري</h2>
+
+</div>
+
+<div class="planet-card" data-planet="saturn">
+
+<div class="planet saturn"></div>
+<img src="images/saturn.jpg" alt="Saturn" class="planet-image" width="200" height="200">
+<h2>زحل</h2>
+
+</div>
+
+<div class="planet-card" data-planet="uranus">
+
+<div class="planet uranus"></div>
+<img src="images/uranus.jpg" alt="Uranus" class="planet-image" width="200" height="200">
+<h2>أورانوس</h2>
+
+</div>
+
+<div class="planet-card" data-planet="neptune">
+
+<div class="planet neptune"></div>
+<img src="images/neptune.jpg" alt="Neptune" class="planet-image"  width="200" height="200">
+<h2>نبتون</h2>
+
+</div>
+
+</section>
+
+<div id="planetModal" class="modal">
+
+<div class="modal-content">
+
+<span id="closeBtn">
+✖
+</span>
+
+<h2 id="planetName"></h2>
+
+<p id="planetInfo"></p>
+
+<button id="discoverBtn">
+
+اكتشف الكوكب 🚀
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/planets.js"></script>
+
+</body>
+
+</html>
